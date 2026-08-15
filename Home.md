@@ -6,7 +6,7 @@ VIP-Auctions is a Minecraft auction house by **VIP Plugins**. Players can Buy No
 
 ## Wiki
 
-- [[Alpha-1.0.0]] — current release docs (install, commands, permissions, booths)
+- [Alpha-1.0.0](https://github.com/VIP-Plugins/VIP-Auctions/wiki/Wiki-Page-for-Alpha%E2%80%901.0.0) — current release docs (install, commands, permissions, booths)
 
 ## Links
 
